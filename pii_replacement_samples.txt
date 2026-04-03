@@ -1,0 +1,145 @@
+Total response docs processed: 27824
+Docs with any replacement: 11718
+Total masked instances: {'email': 13853, 'phone': 104195, 'ip': 1511}
+================================================================================
+
+=== Sample 1 ===
+URI: https://garmsmarket.com/products/naslan-light-watro-gilet
+Masked counts: email=1, phone=1, ip=0
+Masked preview:
+Skip to content • Home • FURTHER REDUCED • All Products • Sweatshirts and Hoodies • T-Shirts • Polo Shirts • Outerwear • Winter Jackets • Cardigans • Sneaker and Shoes • Jeans and Pants • Accessories • Brands • Acne Studios • Balmain • Burberry • C.P. Company • Canada Goose • Dsquared2 • Fendi • Gucci • Louis Vuitton • Moncler • Parajumpers • Palm Angels • Prada • Saint Laurent • Stone Island • Valentino • Contact • Sell To Us • Authenticate Log in Country/region • AFN ؋ | Afghanistan • EUR € | ...
+--------------------------------------------------------------------------------
+
+=== Sample 2 ===
+URI: https://pieceofcake0716.com/products/sanrio-happy-graduation-pompompurin-big-plush
+Masked counts: email=1, phone=1, ip=0
+Masked preview:
+• Log in • or • Create account Cart 0 Cart 0 • Shop + - • All Shop • Shop New! • Graduation / Birthday Gift • Handmade Goodies • Korea Sanrio • Miniso • San-X • Plush & Toys + - • All Plush & Toys • Shop All Plush & Toys • Plush & Mascots • Collectibles & Keychains • Blind Box & Figures • Stationery + - • All Stationery • Shop All Stationery • Planner 2023 • Albums & Case & Holder • Notebooks & Memo • Stickers • Writing & Tools • Apparel + - • Shop All Apparel • Tops & Bottoms • Socks & Shoes • ...
+--------------------------------------------------------------------------------
+
+=== Sample 3 ===
+URI: https://balakovo24.ru/prigotovtes-zaplatit-shtrafy-za-eti-4-dejstviya-kotorye-mozhno-sovershit-v-svoej-kvartire
+Masked counts: email=1, phone=0, ip=0
+Masked preview:
+Балаково24 • Новости Балаково • Мировые новости • Афиша • Фоторепортажи • Дайджест • Видеосюжеты • Лица города Меню Сообщить новость • Новости Балаково • Мировые новости • Афиша • Фоторепортажи • Дайджест • Видеосюжеты • Лица города • Новости Балаково • Мировые новости • Афиша • Фоторепортажи • Дайджест • Видеосюжеты • Лица города Приготовьтесь заплатить штрафы за эти 4 действия, которые можно совершить в своей квартире! 11.05.2023, 11:56 6423 Депутат Госдумы от “Единой России” Никита Чаплин нап...
+--------------------------------------------------------------------------------
+
+=== Sample 4 ===
+URI: http://aumagmapresentdelecriture.hautetfort.com/tag/retrouver+confiance
+Masked counts: email=1, phone=0, ip=0
+Masked preview:
+Ok En poursuivant votre navigation sur ce site, vous acceptez l'utilisation de cookies. Ces derniers assurent le bon fonctionnement de nos services. En savoir plus. AU MAGMA PRESENT DE L'ECRITURE Lorsque l'informulable cherche ses mots. Me contacter Photo À propos VOYAGE AU MEXIQUE voyage au Mexique : Vivez une expérience unique au coeur du Mexique et découvrez les merveilles et les secrets qu'il cache. Notes récentes • SUR LA POINTE DE L'ÂME 15 • SUR LA POINTE DE L'ÂME 14 • SUR LA POINTE DE L'Â...
+--------------------------------------------------------------------------------
+
+=== Sample 5 ===
+URI: https://usine-services.fr/2025/01/06/nettoyage-bureau-prevenir-la-propagation-de-maladies/
+Masked counts: email=1, phone=0, ip=1
+Masked preview:
+Skip to the content 1 rue des rougeriots 77600 Chanteloup en Brie |||IP_ADDRESS|||.76 Par téléphone ou SMS Lundi - Ven : 8h30 - 19h00 |||EMAIL_ADDRESS||| • Accueil • Nos prestations • Bureaux TPE/PME • Cabinets médicaux et paramédicaux • Chantier • Notre fonctionnement • FACILITY MAINTENANCE • Actualités • Contact et devis • Espace client • Accueil • Nos prestations • Bureaux TPE/PME • Cabinets médicaux et paramédicaux • Chantier • Notre fonctionnement • FACILITY MAINTENANCE • Actualités • Conta...
+--------------------------------------------------------------------------------
+
+=== Sample 6 ===
+URI: https://www.airgiftpoland.com/product-page/bukiet-balonowy-z-helem-0582-foliowy-serce
+Masked counts: email=2, phone=1, ip=0
+Masked preview:
+top of page +48 604 687 914 |||EMAIL_ADDRESS||| • Air Gift Poland • Balony z helem • Dziecko • Kobieta • Mężczyzna • Cyfry • Narodziny • Baby Shower • Pudełko niespodzianka • Ścianki balonowe • Girlandy • Dla dziecka • Dla kobiety • Dla mężczyzny • Baby Shower • I Komunia Święta • Neony • Wynajem • Produkcja • Bukiety • Atrakcje • Akcesoria • Stojaki na kwiaty • Obrusy i serwety • Podtalerze • Candy Bar • Rozmieszczenie gości • Cennik • Regulamin • O nas • More Use tab to navigate through the me...
+--------------------------------------------------------------------------------
+
+=== Sample 7 ===
+URI: https://lacledechain.com/traction-stock/0887/
+Masked counts: email=2, phone=5, ip=0
+Masked preview:
+|||PHONE_NUMBER||| Laclede Chain LOGO Find a Sales Rep • Products • Close • Traction Products • Close • Tire Chain Finder • Parts, Tools, & Accs. • Alpha Trax® • Overhead Lifting • Close • Chain • Close • Grade 120 Chain • Grade 100 Chain • Grade 80 Chain • Grade 120 Hooks & Fittings • Close • Grade 120 Clevis Sling Hook with Latch • Grade 120 Clevis Grab Hook with Cradle • Quality • Grade 100 Hooks & Fittings • Close • Hooks & Fittings Grade 100 • Grade 100 Oblong Master Link • Grade 100 Master...
+--------------------------------------------------------------------------------
+
+=== Sample 8 ===
+URI: https://pressbooks.pub/hymnbook/chapter/i-take-thy-promise-lord-in-all-its-length/
+Masked counts: email=0, phone=0, ip=126
+Masked preview:
+" Skip to content Toggle Menu Primary Navigation • Home • Read • Sign in Want to create or adapt books like this? Learn more about how Pressbooks supports open publishing practices. Book Contents Navigation Contents 1. Worship 1. 1. Crown Him with many crowns 2. 2. O for a thousand tongues to sing 3. 3. Oh, worship the King 4. 4. Ye servants of God 5. 5. Great is Thy faithfulness 6. 6. Thine be the glory, risen, conquering Son 7. 7. Give to our God immortal praise! 8. 8. The strife is o’er, the ...
+--------------------------------------------------------------------------------
+
+=== Sample 9 ===
+URI: https://sadangac.com/board/honors/view.asp?q=73&page=3&searchCategory=
+Masked counts: email=2, phone=0, ip=0
+Masked preview:
+사당건축토목학원 사당건축토목학원 전국지점 서울 부산 • 학원소개 • 인사말 • 강사소개 • 오시는길 • 개설강좌 • 건축시공기술사 • 건설안전기술사 • 토목시공기술사 • 건축품질시험기술사 • 토목품질시험기술사 • 건축기계설비ㆍ공조냉동기계기술사 • 수험정보 • 기출문제 • 동영상강의 • 국비지원안내 • 커뮤니티 • 공지사항 • Honor's Club • 네이버카페 • 대표문의 : 02-6213-0700 • 전국지점 전국지점 홈페이지 바로가기 지점을 선택하시면 해당 홈페이지로 이동합니다. 서울본원 부산분원 Honor's Club 126회 건설안전기술사 최종합격자 명단(본원 6명 합격) 2023-05-03 오후 5:39:00 건설안전기술사 학원소개 |이용약관 | 개인정보 처리방침 사당건축토목학원 | 주소 : 서울시 서초구 방배천로8길 5, 대왕빌딩 4층 | 대표자 : 허지은 고객센터 : 02-6213-0700 | FAX : 02-6213-0800 | |||EMAIL_ADDRESS||| |...
+--------------------------------------------------------------------------------
+
+=== Sample 10 ===
+URI: https://langhe.net/evento/more-than-kids-04-06-2025/
+Masked counts: email=2, phone=1, ip=0
+Masked preview:
+• Visita le Langhe • Pacchetti LangheBox • Pacchetti personalizzati • Chiedici un consiglio • Esperienze e attività • Passeggiate e outdoor • Ricerca Esclusiva del Tartufo Bianco d’Alba • Cantine e degustazioni • Wellness & Spa • Cascine • Botteghe • Dove mangiare • Dove dormire • Location per Eventi • Come arrivare • Attrazioni e percorsi • Città e paesi delle Langhe • Eventi • Wine & Food • Sagre e fiere • Musica e nightlife • Sport e passeggiate • Famiglie e bambini • Mostre • Cultura e Cinem...
+--------------------------------------------------------------------------------
+
+=== Sample 11 ===
+URI: https://www.versee.de/Schreibtisch-Konferenztisch-VST1-150-x-75-cm-19mm-Weiss-ABS-Schwarz-Hinten-Links-Mitte-Rechts-Ohne-Kabelkanal
+Masked counts: email=1, phone=0, ip=0
+Masked preview:
+• News • Kontakt VERSEE GmbH versee.de • Passwort vergessen Neu hier? Jetzt registrieren! • 0 Bitte fügen Sie mindestens zwei Artikel zur Vergleichsliste hinzu. • 0 Wunschzettel erstellen • 0,00 € Es befinden sich keine Artikel im Warenkorb. Menü Zurück • Büromöbel System8X Büromöbel System8X anzeigen Lowboards Lowboards Sideboards Sideboards Highboards Highboards Regale Regale Standcontainer Standcontainer • Standcontainer anzeigen • Metall (1) • Holz (3) Rollcontainer Rollcontainer • Rollconta...
+--------------------------------------------------------------------------------
+
+=== Sample 12 ===
+URI: https://hnrnph2.com/sample-page/
+Masked counts: email=1, phone=0, ip=0
+Masked preview:
+Skip to content HNRNPH2-related Disorders Connecting families, understanding the disease, and finding treatment Menu • Home • Research • How You Can Help • Map of Cases • Annual Family Meeting • Family Meeting 2020 • Family Meeting 2019 • Family Meeting 2018 • 2022 HNRNP Virtual Scientific Symposium • Family Meeting 2021 • Family Meeting 2022 • Donate • Bain Brain Lab • Autism • Epilepsy and Seizures • Rett Syndrome • Rare Diseases • Recent News • Social Media Pages • Coming Soon Search HNRNPH2-...
+--------------------------------------------------------------------------------
+
+=== Sample 13 ===
+URI: https://musicbrainz.org/release-group/70d3b412-af99-3d38-b7a1-ed7a415aaa13
+Masked counts: email=0, phone=7, ip=0
+Masked preview:
+MusicBrainz • Log in • Create account • About us ▾ • About MusicBrainz • Sponsors • Team • Shop • Contact us • Data licenses • Social contract • Code of Conduct • Privacy policy • GDPR compliance • Copyright and DMCA compliance • Data removal policy • Auto-editor elections • Privileged user accounts • Statistics • Timeline graph • MusicBrainz history • Products ▾ • MusicBrainz Picard • AudioRanger • Mp3tag • Yate Music Tagger • MusicBrainz for Android • MusicBrainz Server • MusicBrainz Database ...
+--------------------------------------------------------------------------------
+
+=== Sample 14 ===
+URI: https://www.motoblok-shop.ru/product/gruntozatsepy-samoochischayuschiesya-ne-skvoznaya-vtulka
+Masked counts: email=1, phone=0, ip=1
+Masked preview:
+• Каталог • Доставка • Оплата • Кредит • Сервис • Отзывы • Акции • Личный кабинет Сравнение: Корзина: Интернет-магазин Мотоблок-Шоп Режим работы: пн-пт: 9:00-18:00 сб-вс: выходной Написать письмо: круглосуточно |||EMAIL_ADDRESS||| Только сообщения +7(903)748-10-50 По России бесплатно 8(800)511-21-76 8(499)112-39-66 • ДВИГАТЕЛИ ДИЗЕЛЬНЫЕ • ЗАПЧАСТИ • Аккумуляторы • Амортизаторы • Баки • Барабаны • Балки • Блоки подрулевых переключателей • Блоки управления • Блоки цилиндров двигателя • Болты • Вал...
+--------------------------------------------------------------------------------
+
+=== Sample 15 ===
+URI: https://www.boersennews.de/nachrichten/artikel/dpa-afx/boerse-frankfurt-news-steyr-kurs-geht-durch-die-decke-nebenwerte/4725651/
+Masked counts: email=0, phone=2, ip=0
+Masked preview:
+• DAX ±0,00 % Gold ±0,00 % BörsenNEWS.de • Home • Börse • Märkte • Trends • Branchen • Regionen • Länder • Kontinente • Regionen • Handelsabkommen • Top-Flop • Aktien • Indizes • Rohstoffe • Crypto • Derivate • Analyse • Niedrigstes KGV • Beste Dividende • Marktkapitalisierung • Meistgehandelt • Beste Performance • Termine • Handelskalender • Verfallstage • Community • Foren Übersicht • Meistdiskutiert • Community • News • Aktien • Indizes • Rohstoffe • Fonds • Anleihen • Zertifikate • Optionssc...
+--------------------------------------------------------------------------------
+
+=== Sample 16 ===
+URI: https://africanevents.com/tag/pennsylvania/
+Masked counts: email=1, phone=1, ip=0
+Masked preview:
+logo • Held african events 2020 • Held Events 2025 • Held events 2019 • Held events 2018 • Held events 2017 • Held events 2016 • Held events 2015 • Held events 2014 • Held african events 2013 • Classic events – featured • All Held African Events – ARCHIVE • Profiles • Feature African Profiles • Africa Related Interviews • Classics • Editorials • Discuss • Arts/Culture • African Quotes, Proverbs, Idioms, Sayings, and Expressions • African Quotes and Proverbs Chapter 1 • African Quotes and Proverb...
+--------------------------------------------------------------------------------
+
+=== Sample 17 ===
+URI: https://shop.kraeuter-hebel.de/epages/45404762.sf/de_DE/?ObjectPath=/Shops/45404762/Categories/Tee
+Masked counts: email=1, phone=2, ip=0
+Masked preview:
+(0) zurück zur Website Konto Anmeldung Kategorien • Neu! • Bestseller • Gewürzzubereitungen im Bügelverschluss-Glas • Geschenke und Sets • Erkältungszeit • Gewürzmischungen • Gewürze • Kräuter • Dip-Gewürze • Gourmet-Salze • Pfeffer- und Chili-Spezialitäten • Tellofix • Tee • Früchtetee • Rotbuschtee • Chai-Tee • schwarzer Tee • grüner Tee • Kräutertee • Kräuterteemischungen • Arzneitee • Arzneiteemischungen • Trockenfrüchte & Snacks • Müller Kräuter-Bonbons • Getreide und Saaten • Über uns Länd...
+--------------------------------------------------------------------------------
+
+=== Sample 18 ===
+URI: http://atlasflacma.weebly.com/colombia-idh.html
+Masked counts: email=0, phone=1, ip=0
+Masked preview:
+• Home • Comentarios al Atlas • Tabla General de Materias • Antigua & Barbuda • Datos Generales • Emblemas Nacionales • Ficha País • Descentralización • Argentina • Datos generales • Emblemas Nacionales • Ficha País • Autoridades • AUTORIDADES FEDERACIÓN ARGENTINA DE MUNICIPIOS • Constitución de la Nación Argentina • Actualización del informe de presupuesto • Aportes para el Desarrollo Humano en Argentina 2009 • COTAB • Estructura Poblacional • Formularios e Instructivos • INAP • Relaciones entr...
+--------------------------------------------------------------------------------
+
+=== Sample 19 ===
+URI: http://ads.koreatimes.com/sub.html?branch=LA&msection=&section=3008&no=161&action=read&did=0320
+Masked counts: email=0, phone=1, ip=0
+Masked preview:
+• 케이타운1번가 방문하기 • LA NY Washington DC San Francisco Chicago Seattle Hawaii Atlanta Philadelphia Toronto • 회원가입 Koreatimes Los Angeles • 홈 • 구인/구직 • 렌트/리스/하숙 • 학생모집 • 사업체매매 • 부동산 • 전문업체 • 중고차 New York • 홈 • 구인/구직 • 렌트/리스/하숙 • 학생모집 • 사업체매매 • 부동산 • 전문업체 • 중고차 San Francisco • 홈 • 구인/구직 • 렌트/리스/하숙 • 학생모집 • 사업체매매 • 부동산 • 전문업체 • 중고차 Washington DC • 홈 • 구인/구직 • 렌트/리스/하숙 • 학생모집 • 사업체매매 • 부동산 • 전문업체 • 중고차 • K타운 1번가 | 부동산 | 자동차 | 전자신문 | 한인업소록 구인/구직 렌트/리스/하숙 학생모집 사업체매매 부동산 전문업체 중고차 자동차광장 Home > > 제 목 루이지에나 공...
+--------------------------------------------------------------------------------
+
+=== Sample 20 ===
+URI: https://zoovidnoe.ru/catalog/chetveronogiy-gurman/
+Masked counts: email=1, phone=0, ip=0
+Masked preview:
+ЧЕТВЕРОНОГИЙ ГУРМАН - Интернет-магазин (зоомагазин) товаров для животных (кормов, игрушек) • О нас • Бренды • Доставка и оплата • Полезные статьи • Магазины Войти Регистрация • Назад • КОШКИ КОШКИ КОШКИ КОШКИ • Назад • Популярное • Влажные корма • Сухие корма • Лакомства • Игрушки • Цена • до 1000₽ • от 1000₽ до 3000₽ • от 3000₽ • Возраст • до 1 года • 1-6 лет • от 7 лет • Производитель • INNESCO • Роял Канин • Рио • Страна • Россия • Германия • Италия • Франция • СОБАКИ СОБАКИ СОБАКИ СОБАКИ • Н...
+--------------------------------------------------------------------------------
+

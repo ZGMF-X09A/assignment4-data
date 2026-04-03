@@ -1,0 +1,25 @@
+HTTP request sent, awaiting response... 206 Partial Content
+Length: 1055989383 (1007M), 1033922628 (986M) remaining [application/octet-stream]
+Saving to: ‘enwiki-20240420-extracted_urls.txt.gz’
+
+
+
+2026-01-07 00:23:22 (2.56 KB/s) - Connection closed at byte 23377157. Retrying.
+
+--2026-01-07 00:23:29--  (try:10)  https://downloads.cs.stanford.edu/nlp/data/nfliu/cs336-spring-2024/assignment4/enwiki-20240420-extracted_urls.txt.gz
+Connecting to downloads.cs.stanford.edu (downloads.cs.stanford.edu)|171.64.64.22|:443... connected.
+HTTP request sent, awaiting response... 206 Partial Content
+Length: 1055989383 (1007M), 1032612226 (985M) remaining [application/octet-stream]
+Saving to: ‘enwiki-20240420-extracted_urls.txt.gz’
+
+
+
+2026-01-07 00:45:09 (2.89 KB/s) - Connection closed at byte 27440071. Retrying.
+
+--2026-01-07 00:45:19--  (try:11)  https://downloads.cs.stanford.edu/nlp/data/nfliu/cs336-spring-2024/assignment4/enwiki-20240420-extracted_urls.txt.gz
+Connecting to downloads.cs.stanford.edu (downloads.cs.stanford.edu)|171.64.64.22|:443... connected.
+HTTP request sent, awaiting response... 206 Partial Content
+Length: 1055989383 (1007M), 1028549312 (981M) remaining [application/octet-stream]
+Saving to: ‘enwiki-20240420-extracted_urls.txt.gz’
+
+enwiki-20240420-extracted_urls.txt.gz                    3%[+++>                                                                                                                      ]  37.93M  5.56KB/s    eta 3d 12h enwiki-20240420-extracted_urls.txt.gz                    3%[+++>                                                                                                                      ]  37.93M  5.35KB/s    eta 3d 12h enwiki-20240420-extracted_urls.txt.gz                    3%[+++>                                                                                                                      ]  37.93M  5.16KB/s    eta 3d 12h enwiki-20240420-extracted_urls.txt.gz                    3%[+++>                                                                                                                      ]  37.93M  4.99KB/s    eta 3d 12h enwiki-20240420-extracted_urls.txt.gz                    3%[+++>                                                                                                                      ]  37.93M  4.83KB/s    eta 3d 12h enwiki-20240420-extracted_urls.txt.gz                    3%[+++>                                                                                                                      ]  37.93M  --.-KB/s    eta 3d 12h enwiki-20240420-extracted_urls.txt.gz                    3%[+++>                                                                                                                      ]  37.93M  --.-KB/s    eta 3d 12h enwiki-20240420-extracted_urls.txt.gz                    3%[+++>                                                                                                                      ]  37.93M  --.-KB/s    eta 3d 12h enwiki-20240420-extracted_urls.txt.gz                    3%[+++>                                                                                                                      ]  37.93M  --.-KB/s    eta 3d 12h enwiki-20240420-extracted_urls.txt.gz                    3%[+++>                                                                                                                      ]  37.95M  8.02KB/s    eta 3d 12h enwiki-20240420-extracted_urls.txt.gz                    3%[+++>                                                                                                                      ]  37.95M  5.42KB/s    eta 3d 12h enwiki-20240420-extracted_urls.txt.gz                    3%[+++>                                                                                                                      ]  37.95M  4.07KB/s    eta 3d 12h enwiki-20240420-extracted_urls.txt.gz                    3%[+++>                                                                                                                      ]  37.96M  7.38KB/s    eta 3d 12h enwiki-20240420-extracted_urls.txt.gz                    3%[+++>                                                                                                                      ]  37.98M  9.19KB/s    eta 3d 12h enwiki-20240420-extracted_urls.txt.gz                    3%[+++>                                                                                                                      ]  37.98M  7.72KB/s    eta 3d 12h enwiki-20240420-extracted_urls.txt.gz                    3%[+++>                                                                                                                      ]  37.98M  6.69KB/s    eta 3d 12h 

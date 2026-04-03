@@ -1,0 +1,387 @@
+=== Sample 1 ===
+Predicted: en (confidence: 0.324)
+Text preview:
+Hairy Porn TV
+  • Home
+  • Popular
+  • New
+  • Pornstars
+  • Tags
+  • Channels
+  • live cams
+  • dating
+  • AI Girls
+  • English
+    • English
+    • Chinese
+    • Czech
+    • Danish
+    • Dutch
+    • ...
+--------------------------------------------------
+
+=== Sample 2 ===
+Predicted: en (confidence: 0.670)
+Text preview:
+ Skip to content
+Auriga IT Logo
+  • Services
+    • All Services
+    • User Experience & Design
+    • Digital Products
+    • Application Development & Modernization
+    • Data, AI & Analytics
+    • Int...
+--------------------------------------------------
+
+=== Sample 3 ===
+Predicted: zh (confidence: 0.879)
+Text preview:
+亲，肯酷欢迎您！请登录  |  免费注册
+帮助中心
+我的肯酷
+  • 宝宝
+  • 写真
+  • 爱情
+  • 校园
+  • 旅行
+  • 家庭
+全部产品分类
+  •  照片冲印
+  • 让爱成书
+
+    明星杂志册
+
+    • 明星册-11P
+    • 8×12寸竖版软壳杂志册
+    • 软壳照片书-7P
+    • 8x12寸明星杂志册
+    • 软壳照片书-25P
+    • 8x...
+--------------------------------------------------
+
+=== Sample 4 ===
+Predicted: pt (confidence: 0.976)
+Text preview:
+Facebook Instagram RSS Telegram Twitter WhatsApp Youtube
+  • Futebol Profissional
+    • Próximo Jogo
+    • Contratações / Dispensas
+    • Parazão
+    • Copa Verde
+    • Copa do Brasil
+    • Série B
+  ...
+--------------------------------------------------
+
+=== Sample 5 ===
+Predicted: zh (confidence: 0.977)
+Text preview:
+爱车MV-最新车载MV高清DJ视频音乐下载网站
+  • 首页
+  • 排行榜
+  • 视频
+  • 专辑
+  • 歌手
+  • 娱乐
+  • 帮助
+    • 登录
+    当前位置：网站首页 >> 资讯 >> 明星 >> 第3页
+  • 娱乐首页
+  • 综艺
+  • 音乐
+  • 明星
+  • 歌词找歌曲
+
+    • 明星
+
+    共26篇明星
+    3/3
+  • 小鲜肉是该长点心了！...
+--------------------------------------------------
+
+=== Sample 6 ===
+Predicted: fr (confidence: 0.993)
+Text preview:
+  • Newsletter
+  • Contact
+  • Panier
+  • Facebook
+  • Google plus
+  • Youtube
+La Gazette Ariégeoise
+  • Actualités
+    • Politique
+    • Économie
+    • Sports
+    • Nature
+    • Sortir
+    • Patrimoi...
+--------------------------------------------------
+
+=== Sample 7 ===
+Predicted: en (confidence: 0.307)
+Text preview:
+ 
+  • Home
+  • Tags
+
+FashionUnited tags
+
+Search for a tag
+
+  • Swinger International
+
+  • swizz beatz
+
+  • Sycamore Partners
+
+  • sylvain jauze
+
+  • symphony investments
+
+  • syna chen
+
+  • Tabitha We...
+--------------------------------------------------
+
+=== Sample 8 ===
+Predicted: ja (confidence: 0.999)
+Text preview:
+  • 楽天グループ
+    • 楽天西友ネットスーパー
+    • ビューティ
+    • 楽天Kobo
+    • 楽天チケット
+    • 楽天占い
+    • サービス一覧
+  • 楽天市場
+
+Rakuten Fashion
+
+ブランドから探す ショップから探す カテゴリから探す セールから探す すべてのアイテム
+  • アプリは毎月エントリー＆条件達成でポイント最大3倍
+keyboard...
+--------------------------------------------------
+
+=== Sample 9 ===
+Predicted: ar (confidence: 0.959)
+Text preview:
+إرفع إعلانك
+الصفحة الرئيسيةسيارات مستعملةفورد
+
+فورد (صفحة cars)
+
+٩٥٨ إعلانات مبوبة
+
+listing img
+
+موستانج
+
+للبيع موستنق
+
+listing img
+
+وانيت
+
+Twin turbo
+
+٧٬٥٠٠ د.ك
+
+listing img
+
+اكسبدشن
+
+اكسبدشن 2012 ال...
+--------------------------------------------------
+
+=== Sample 10 ===
+Predicted: en (confidence: 0.527)
+Text preview:
+Archer Roof Painting,Roofing Contractor,Sydney,NSW
+Skip to content
+  • Monday - Friday
+  • 07:00 - 21:00
+Facebook Instagram Whatsapp Telegram Youtube Linkedin Pinterest Twitter Tiktok Skype
+Primer off...
+--------------------------------------------------
+
+=== Sample 11 ===
+Predicted: fr (confidence: 0.973)
+Text preview:
+Lisez votre journal Le Courrier Cauchois
+Le Courrier Cauchois premium
+PODCASTS NEWSLETTERS CONNEXION
+S'abonner
+  • Actualités
+  • Faits Divers
+  • Sports
+  • Loisirs
+  • En Continu
+  • Vidéos
+  • Part...
+--------------------------------------------------
+
+=== Sample 12 ===
+Predicted: en (confidence: 0.665)
+Text preview:
+Pages Navigation Menu
+  • Home
+  • Pultruded Products
+    • Structural Shapes & Plate
+    • Grating
+    • Gritted Plate
+    • Structural Building Panels
+    • Studs & Nuts
+    • Ladders & Cages
+    • ...
+--------------------------------------------------
+
+=== Sample 13 ===
+Predicted: it (confidence: 0.944)
+Text preview:
+Skin Autodis Italia rete Ricambisti autofficine meccatronici
+Il Forum dell'Autoriparatore powered by Il Portale degli Autoriparatori Italiani
+Iscriviti ai nostri FEED RSS Seguici su Facebook e diventa...
+--------------------------------------------------
+
+=== Sample 14 ===
+Predicted: ru (confidence: 0.987)
+Text preview:
+  • ПАРТНЕРКИ
+      • CPA партнерки
+      • Гемблинг
+      • Wap Click
+      • Adult
+      • Дейтинг
+      • Интернет - магазины
+      • Дропшиппинг
+      • Товарные
+      • Форекс
+      • Финансовые
+...
+--------------------------------------------------
+
+=== Sample 15 ===
+Predicted: en (confidence: 0.867)
+Text preview:
+Crowdfund Insider
+Crowdfund Insider
+  • Featured
+  • Marketplaces
+  • Offerings
+  • Blockchain & Digital Currency
+  • Fintech
+  • More
+    • Home
+    • Global
+    • Strategy
+    • Politics, Legal & Re...
+--------------------------------------------------
+
+=== Sample 16 ===
+Predicted: ru (confidence: 0.987)
+Text preview:
+Skip navigation
+  • Главная страница
+  • Просмотр
+    • Разделы и коллекции
+    • Просмотр ресурсов по:
+    • Год издания
+    • Авторы
+    • Заголовки
+    • Темы
+  • Войти
+    • Мой архив ресурсов
+   ...
+--------------------------------------------------
+
+=== Sample 17 ===
+Predicted: zh (confidence: 0.978)
+Text preview:
+Menu
+
+Close
+  • 首页
+  • 常见问题
+  • 联系新浪云
+Subscribe
+Menu
+
+2019年12月发票申请须知
+
+04 December 2019
+
+尊敬的用户，您好！
+
+由于公司财务部年底封账，请您在2019年12月18日（含）之前，完成2019全年的开票申请。2019年12月18日至年底充值提交的发票申请，将在2020年1月份开具。
+
+若2019年12月18日以前的发...
+--------------------------------------------------
+
+=== Sample 18 ===
+Predicted: en (confidence: 0.210)
+Text preview:
+亚洲国产成人资源在线电影_久久无码专区免费看_日韩r级视频在线观看_亚洲色偷偷偷网站色偷一区
+
+      • <object id="gabdo"></object>
+      
+   
+      
+	
+      
+		
+      
+			
+		
+      
+		
+      
+			
+      
+				
+      
+					
+      
+						
+						
+				...
+--------------------------------------------------
+
+=== Sample 19 ===
+Predicted: en (confidence: 0.780)
+Text preview:
+  • Podcast
+  • Podcast
+  • Facebook
+  • Youtube
+  • Linkedind
+  • Twitter
+  • Instagram
+  • Flickr
+  • ASF Merch
+FREE MEMBERSHIP DONATE NOW VOLUNTEER
+  • Podcast
+  • Podcast
+  • Facebook
+  • Youtube
+...
+--------------------------------------------------
+
+=== Sample 20 ===
+Predicted: en (confidence: 0.807)
+Text preview:
+  • Home
+  • Agents
+  • Properties
+    • Our Agent's Listings
+    • Map Search
+  • Blog
+  • Info
+    • Buying
+      • Buying Resources
+      • Mortgage Calculator
+    • Selling
+      • Selling Resourc...
+--------------------------------------------------
+
